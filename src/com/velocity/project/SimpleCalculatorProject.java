@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class SimpleCalculatorProject {
 	public static void main(String[] args) {
+		System.out.println("Hello Your calculator is here");
 		Scanner sc = new Scanner(System.in);
 		int choice;
 		double a, b, result;
